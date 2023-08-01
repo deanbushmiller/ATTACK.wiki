@@ -7,13 +7,14 @@
     Invoke-AtomicTest T####.00# -GetPrereqs
     Invoke-AtomicTest T####.00# -TestNumbers #
 ### Part 1
-*	Execution
+1. Execution
     Invoke-AtomicTest T1204.002 -TestNumbers 1
+
     Invoke-AtomicTest T1204.002 -TestNumbers 8
-*	Persistence
+1. Persistence
     Invoke-AtomicTest T1543.003 -TestNumbers 2
-*	Privilege Escalation
+1. Privilege Escalation
     Invoke-AtomicTest T1055.001 -TestNumbers 1
 ### Part 2
-*	Defense Evasion
+1. Defense Evasion
     Invoke-AtomicTest T1564.002 -TestNumbers 1
