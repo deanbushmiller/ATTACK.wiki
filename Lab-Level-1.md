@@ -8,6 +8,9 @@
     IEX (IWR 'https://raw.githubusercontent.com/redcanaryco/invoke-atomicredteam/master/install-atomicredteam.ps1' -UseBasicParsing); Install-AtomicRedTeam -getAtomics -Force
 ## Template for command (up arrow is your friend)
     Invoke-AtomicTest T####.00# -GetPrereqs
+
+***
+
     Invoke-AtomicTest T####.00# -TestNumbers #
 ### Part 1
 #### Execution
