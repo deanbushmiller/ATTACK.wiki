@@ -2,17 +2,18 @@
 ## Open lab machine to this page
 ## Open File browser:
 > C:\Users\Administrator\AppData\Local\Temp
+## Open Notepad and copy these commands to it an save to desktop
 ## Template for command (up arrow is your friend)
-> * Invoke-AtomicTest T####.00# -GetPrereqs
-> * Invoke-AtomicTest T####.00# -TestNumbers #
+>  Invoke-AtomicTest T####.00# -GetPrereqs
+>  Invoke-AtomicTest T####.00# -TestNumbers #
 ### Part 1
 *	Execution
-> * Invoke-AtomicTest T1204.002 -TestNumbers 1
-> * Invoke-AtomicTest T1204.002 -TestNumbers 8
+>  Invoke-AtomicTest T1204.002 -TestNumbers 1
+>  Invoke-AtomicTest T1204.002 -TestNumbers 8
 *	Persistence
-> * Invoke-AtomicTest T1543.003 -TestNumbers 2
+>  Invoke-AtomicTest T1543.003 -TestNumbers 2
 *	Privilege Escalation
-> * Invoke-AtomicTest T1055.001 -TestNumbers 1
+>  Invoke-AtomicTest T1055.001 -TestNumbers 1
 ### Part 2
 *	Defense Evasion
-> * Invoke-AtomicTest T1564.002 -TestNumbers 1
+>  Invoke-AtomicTest T1564.002 -TestNumbers 1
