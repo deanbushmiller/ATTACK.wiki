@@ -20,3 +20,14 @@
 ### Part 2
 #### Defense Evasion
     Invoke-AtomicTest T1564.001 -TestNumbers 3
+#### Discovery
+    Invoke-AtomicTest T1518.001 -TestNumbers 1
+    Invoke-AtomicTest T1518.001 -TestNumbers 2
+    Invoke-AtomicTest T1518.001 -TestNumbers 5
+#### Lateral Movement
+#### Collection
+    Invoke-AtomicTest T1113 -TestNumbers 6
+#### Command and Control
+    Invoke-AtomicTest T1106 -TestNumbers 9
+    Invoke-AtomicTest T1106 -TestNumbers 10
+
