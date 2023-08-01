@@ -19,4 +19,4 @@
     Invoke-AtomicTest T1055.001 -TestNumbers 1
 ### Part 2
 #### Defense Evasion
-    Invoke-AtomicTest T1564.002 -TestNumbers 1
+    Invoke-AtomicTest T1564.001 -TestNumbers 3
