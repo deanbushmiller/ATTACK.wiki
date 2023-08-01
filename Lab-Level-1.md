@@ -15,6 +15,7 @@
 ### Part 1
 #### Execution
     Invoke-AtomicTest T1204.002 -TestNumbers 1
+> Why did it fail? What can you do about it?
 
 ***
 
