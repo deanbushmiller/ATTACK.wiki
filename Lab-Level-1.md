@@ -3,6 +3,9 @@
 ## Open File browser:
 > C:\Users\Administrator\AppData\Local\Temp
 ## Open Notepad and copy these commands to it an save to desktop
+    RUN POWERSHELL AS ADMIN
+    [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+    IEX (IWR 'https://raw.githubusercontent.com/redcanaryco/invoke-atomicredteam/master/install-atomicredteam.ps1' -UseBasicParsing); Install-AtomicRedTeam -getAtomics -Force
 ## Template for command (up arrow is your friend)
     Invoke-AtomicTest T####.00# -GetPrereqs
     Invoke-AtomicTest T####.00# -TestNumbers #
