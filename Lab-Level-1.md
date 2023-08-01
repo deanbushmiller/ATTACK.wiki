@@ -20,6 +20,9 @@
 ***
 
     Invoke-AtomicTest T1204.002 -TestNumbers 8
+> goto C:\Users\Administrator\AppData\Local\Temp\
+> Drill down to the numbered directory
+> What artifact do you see?
 #### Persistence
     Invoke-AtomicTest T1543.003 -TestNumbers 2
 #### Privilege Escalation
