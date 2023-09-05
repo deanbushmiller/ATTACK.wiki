@@ -2,8 +2,14 @@
 ## All installs are easier with cut and paste
 * do this set of instructions by opening this github page inside you windows machine
 * remember to use chrome or firefox
+* From github.com/deanbushmiller/ATTACK
+* Click Code | download zip
+* navigate to download folder in the file explorer
+* Rightclick the ATTACL-main.zip choose extract all
+* Click Extract to default location
 
 ## Install config files for sysmon
+
 * test-sysmon-config.xml located in github download  under \Lab-sysmon
 * copy file to C:\Windows\Sysmon\
 ## Install Sysmon
@@ -16,7 +22,26 @@
 * C:\Windows\Sysmon\sysmon -accepteula -i C:\Windows\Sysmon\test-sysmon-config.xml
 
 ### Confirm sysmon running
-Open Powershell as administrator
-get-service -Name Sysmon
+* Open Powershell as administrator
+* get-service -Name Sysmon
+* NOTE in a production environment you might dig into services, and set recovery actions for failure
+* Or even shutdown and restart if someone is tampering with this service
+
+### Configure Windows event viewer Custom View
+* open event viewer
+* Right-click Custom View
+* Choose Create Custom View
+* Radio button By Log Event Log 
+* click Dropdown Expand Applications and Services | Microsoft | Windows
+* Check Sysmon
+* Click outside dropdown to dismiss
+* confirm Event Logs: is populated with Microsoft-Windows-Sysmon/Operational
+* Click OK
+* Name the custom log Sysmon
+* Click OK
+
+### Download and unzip https://github.com/olafhartong/sysmon-modular
+* watch https://www.youtube.com/watch?v=Cx_zrM8Hu7Y (20 minutes)
+
 
 
