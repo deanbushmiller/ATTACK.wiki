@@ -13,6 +13,7 @@
 * test-sysmon-config.xml located in github download  under \Lab-sysmon
 * copy file to C:\Windows\Sysmon\
 ## Install Sysmon
+* old version https://web.archive.org/web/20230227175432/https://download.sysinternals.com/files/Sysmon.zip
 * https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
 * Read what sysmon does
 * at Command prompt run as administrator
