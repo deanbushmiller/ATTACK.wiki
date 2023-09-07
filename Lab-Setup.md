@@ -1,31 +1,35 @@
 # Only if you came from a bad windows 2012r2 with IE lockdown installed
 * open a powershell as administrator
-* copy this script that installs firefox
-> `$workdir = "c:\installer\"
+* copy this script  (installs firefox)
 
-> If (Test-Path -Path $workdir -PathType Container)
-> { Write-Host "$workdir already exists" -ForegroundColor Red}
-> ELSE
-> { New-Item -Path $workdir  -ItemType directory }
+***
+    $workdir = "c:\installer\"
 
-> $source = "https://download.mozilla.org/?product=firefox-latest&os=win64&lang=en-US"
-> $destination = "$workdir\firefox.exe"
+If (Test-Path -Path $workdir -PathType Container)
+{ Write-Host "$workdir already exists" -ForegroundColor Red}
+ELSE
+{ New-Item -Path $workdir  -ItemType directory }
 
-> if (Get-Command 'Invoke-Webrequest')
-> {
->      Invoke-WebRequest $source -OutFile $destination
-> }
-> else
-> {
->     $WebClient = New-Object System.Net.WebClient
->     $webclient.DownloadFile($source, $destination)
-> }
+$source = "https://download.mozilla.org/?product=firefox-latest&os=win64&lang=en-US"
+$destination = "$workdir\firefox.exe"
 
-> Start-Process -FilePath "$workdir\firefox.exe" -ArgumentList "/S"
+if (Get-Command 'Invoke-Webrequest')
+{
+     Invoke-WebRequest $source -OutFile $destination
+}
+else
+{
+    $WebClient = New-Object System.Net.WebClient
+    $webclient.DownloadFile($source, $destination)
+}
 
-> Start-Sleep -s 35
+Start-Process -FilePath "$workdir\firefox.exe" -ArgumentList "/S"
 
-> rm -Force $workdir/firefox*`
+Start-Sleep -s 35
+
+rm -Force $workdir/firefox*
+***
+
 # Build Windows 2012 R2 or use my image
 ## All installs are easier with cut and paste
 * do this set of instructions by opening this github page inside you windows machine
