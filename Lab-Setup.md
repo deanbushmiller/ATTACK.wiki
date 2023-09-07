@@ -3,7 +3,7 @@
 * copy this script  (installs firefox)
 
 ***
-    $workdir = "c:\installer\"
+    '$workdir = "c:\installer\"
     
     If (Test-Path -Path $workdir -PathType Container)
     { Write-Host "$workdir already exists" -ForegroundColor Red}
@@ -27,7 +27,7 @@
     
     Start-Sleep -s 35
     
-    rm -Force $workdir/firefox*
+    rm -Force $workdir/firefox*'
 ***
 
 # Build Windows 2012 R2 or use my image
