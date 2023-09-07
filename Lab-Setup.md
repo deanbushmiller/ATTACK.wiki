@@ -1,4 +1,4 @@
-# Only if you came from a bad windows 2012r2 with IE lockdown installed
+# Only if you arrived here from a 2012r2 with IE lockdown installed
 * open a powershell as administrator
 * copy this script  (installs firefox)
 
