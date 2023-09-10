@@ -2,34 +2,11 @@
 * open a powershell as administrator
 * fix the red color
     $Host.PrivateData.ErrorForegroundColor = 'Yellow'
-* copy this script  (installs firefox)
-## BETA testing
-***
-    '$workdir = "c:\installer\"
+* copy this URL to the browser and add the exception if necessary
+* https://ftp.mozilla.org/pub/firefox/releases/52.9.0esr/win64/en-US/Firefox%20Setup%2052.9.0esr.exe
+* once downloaded run the file to install
+
     
-    If (Test-Path -Path $workdir -PathType Container)
-    { Write-Host "$workdir already exists" -ForegroundColor Red}
-    ELSE
-    { New-Item -Path $workdir  -ItemType directory }
-    
-    $source = "https://ftp.mozilla.org/pub/firefox/releases/52.9.0esr/win64/en-US/Firefox%20Setup%2052.9.0esr.exe"
-    $destination = "$workdir\firefox.exe"
-    
-    if (Get-Command 'Invoke-Webrequest')
-    {
-         Invoke-WebRequest $source -OutFile $destination
-    }
-    else
-    {
-        $WebClient = New-Object System.Net.WebClient
-        $webclient.DownloadFile($source, $destination)
-    }
-    
-    Start-Process -FilePath "$workdir\Firefox%20Setup%2052.9.0esr.exe" -ArgumentList "/S"
-    
-    Start-Sleep -s 35
-    
-    rm -Force $workdir/firefox*'
 ***
 
 # Build Windows 2012 R2 or use my image
