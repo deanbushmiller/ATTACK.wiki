@@ -1,7 +1,7 @@
 # Only if you arrived here from a 2012r2 with IE lockdown installed
 * open a powershell as administrator
 * copy this script  (installs firefox)
-
+## BETA testing
 ***
     '$workdir = "c:\installer\"
     
@@ -10,7 +10,7 @@
     ELSE
     { New-Item -Path $workdir  -ItemType directory }
     
-    $source = "https://download.mozilla.org/?product=firefox-latest&os=win64&lang=en-US"
+    $source = "https://ftp.mozilla.org/pub/firefox/releases/52.9.0esr/win64/en-US/Firefox%20Setup%2052.9.0esr.exe"
     $destination = "$workdir\firefox.exe"
     
     if (Get-Command 'Invoke-Webrequest')
@@ -23,7 +23,7 @@
         $webclient.DownloadFile($source, $destination)
     }
     
-    Start-Process -FilePath "$workdir\firefox.exe" -ArgumentList "/S"
+    Start-Process -FilePath "$workdir\Firefox%20Setup%2052.9.0esr.exe" -ArgumentList "/S"
     
     Start-Sleep -s 35
     
