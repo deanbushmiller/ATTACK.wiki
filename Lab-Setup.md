@@ -1,5 +1,7 @@
 # Only if you arrived here from a 2012r2 with IE lockdown installed
 * open a powershell as administrator
+* fix the red color
+    $Host.PrivateData.ErrorForegroundColor = 'Yellow'
 * copy this script  (installs firefox)
 ## BETA testing
 ***
