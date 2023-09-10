@@ -1,5 +1,5 @@
 # Beta outline
-
+## at the bottom of this page is a copy paste for your local windows notepad.
 # Initial access and execution
 ## Presentation: Atomic tests for Windows
 ## TA-Initial access
@@ -102,3 +102,10 @@
 ####  https://hausec.com/2021/03/04/creating-a-red-blue-team-home-lab/
 ## Group discussion:
 ### Your problems using test labs
+## Copy & Paste
+* the problem with copy/paste (clipboard) from a browser window into a powershell will go away if you copy to a notepad and then copy from notepad to the powershell
+* copy/paste and save this to a notepad doc on the desktop
+
+***
+
+
