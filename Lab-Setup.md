@@ -16,8 +16,22 @@
 * From github.com/deanbushmiller/ATTACK
 * Click Code | download zip
 * navigate to download folder in the file explorer
-* Rightclick the ATTACL-main.zip choose extract all
+* Right-click the ATTACL-main.zip choose extract all
 * Click Extract to default location
+
+## Install putty and generate keys For 1552.002 #2
+* https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+* Choose & download MSI (‘Windows Installer’) 64-bit x86
+* open powershell
+* type puttygen.exe
+* choose RSA & click generate
+* wiggle mouse
+* no passphrase (because we are playing the part of a silly noob)
+* save and download both keys
+
+## build PGP pub and priv, download locally or use the key set inside the ATTACL-main.zip from above
+* https://pgptool.org/
+* if you want to build a key ring you could pull dead keys from https://keyserver.ubuntu.com/
 
 ## Install config files for sysmon
 
