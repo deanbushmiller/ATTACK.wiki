@@ -39,6 +39,7 @@
 ####  https://attack.mitre.org/tactics/TA0006/
 ## Group discussion:
 ### T-Hide Artifacts: Hidden Users
+####  Prep lab https://github.com/deanbushmiller/ATTACK/wiki/Lab-Setup#install-putty-and-generate-keys-for-1552002-2
 ####  https://attack.mitre.org/techniques/T1564/002
 ####  https://atomicredteam.io/defense-evasion/T1564/#atomic-test-2---create-a-hidden-user-called-
 ### T-Unsecured Credentials- Private Keys
