@@ -12,11 +12,18 @@
 > Why did it fail? What can you do about it?
 
 ***
-
-    Invoke-AtomicTest T1204.002 -TestNumbers 8
+    Invoke-AtomicTest T1204.002 -TestNumbers 5
 > goto C:\Users\Administrator\AppData\Local\Temp\
 > Drill down to the numbered directory
 > What artifact do you see?
+
+***
+
+What happened?
+<img width="300" height="397" alt="atomic_test5_full_chain_with_email" src="https://github.com/user-attachments/assets/3e2ca9db-b873-453e-8611-c55e732bf999" />
+
+
+
 #### Persistence
     Invoke-AtomicTest T1543.003 -TestNumbers 2
 #### Privilege Escalation
