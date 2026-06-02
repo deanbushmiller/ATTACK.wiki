@@ -17,7 +17,7 @@
 > Drill down to the numbered directory
 > What artifact do you see?
 
-*** What happened?
+#### What happened?
 ***
 <img width="600" height="800" alt="atomic_test5_full_chain_with_email" src="https://github.com/user-attachments/assets/3e2ca9db-b873-453e-8611-c55e732bf999" />
 
