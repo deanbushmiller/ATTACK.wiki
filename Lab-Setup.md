@@ -19,6 +19,20 @@
 * Right-click the ATTACL-main.zip choose extract all
 * Click Extract to default location
 
+# Normal lab setup 
+## Open lab machine to this page
+## Open File browser:
+> C:\Users\Administrator\AppData\Local\Temp
+## Open Notepad and copy these commands to it an save to desktop
+    RUN POWERSHELL AS ADMIN
+### First Time command 1
+    [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+### First Time command 2
+    IEX (IWR 'https://raw.githubusercontent.com/redcanaryco/invoke-atomicredteam/master/install-atomicredteam.ps1' -UseBasicParsing); Install-AtomicRedTeam -getAtomics -Force
+### Every new powershell makes it viewable (sometimes you get an error on restart, up arrow and do it a second time)
+    $Host.PrivateData.ErrorForegroundColor = 'Yellow'; if ($?) {Import-Module "C:\AtomicRedTeam\invoke-atomicredteam\Invoke-AtomicRedTeam.psd1" -Force}
+
+# Extras
 ## Install putty and generate keys For 1552.002 #2
 * https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 * Choose & download MSI (‘Windows Installer’) 64-bit x86
