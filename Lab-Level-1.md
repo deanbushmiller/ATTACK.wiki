@@ -11,10 +11,9 @@
 [User Execution](https://attack.mitre.org/techniques/T1204)
 [Malicious File](https://attack.mitre.org/techniques/T1204/002/)
 
-### [Atomic Test](https://www.atomicredteam.io/docs/atomics/T1204.002#atomic-test-5-office-launching-bat-file-from-appdata)
+## [Atomic Test](https://www.atomicredteam.io/docs/atomics/T1204.002#atomic-test-5-office-launching-bat-file-from-appdata)
 
-
-#### Execution
+### Copy to powershell
     Invoke-AtomicTest T1204.002 -TestNumbers 1
 > Why did it fail? What can you do about it?
 
