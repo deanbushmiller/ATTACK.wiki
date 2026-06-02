@@ -19,8 +19,9 @@
 
 #### What happened?
 ***
-<img width="600" height="800" alt="atomic_test5_full_chain_with_email" src="https://github.com/user-attachments/assets/3e2ca9db-b873-453e-8611-c55e732bf999" />
 
+
+<img width="600" height="700" alt="atomic_test5_no_cleanup" src="https://github.com/user-attachments/assets/5b7e41ff-80de-486a-844c-c46934f4f9d7" />
 
 
 #### Persistence
