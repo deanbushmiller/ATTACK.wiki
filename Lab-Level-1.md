@@ -1,11 +1,13 @@
 # Labs for level 1 class
 
-## Template for command (up arrow is your friend)
+## Template for commands (up arrow is your friend)
+## Always get prerequisites
     Invoke-AtomicTest T####.00# -GetPrereqs
-
+    Invoke-AtomicTest T####.00# -TestNumbers # -GetPrereqs
+## Then execute 
+    Invoke-AtomicTest T####.00# -TestNumbers #
 ***
 
-    Invoke-AtomicTest T####.00# -TestNumbers #
 ## [Techniques](https://attack.mitre.org/techniques/enterprise)
 [Enterprise](https://attack.mitre.org/techniques/enterprise)
 [User Execution](https://attack.mitre.org/techniques/T1204)
