@@ -1,15 +1,4 @@
 # Labs for level 1 class
-## Open lab machine to this page
-## Open File browser:
-> C:\Users\Administrator\AppData\Local\Temp
-## Open Notepad and copy these commands to it an save to desktop
-    RUN POWERSHELL AS ADMIN
-### First Time command 1
-    [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-### First Time command 2
-    IEX (IWR 'https://raw.githubusercontent.com/redcanaryco/invoke-atomicredteam/master/install-atomicredteam.ps1' -UseBasicParsing); Install-AtomicRedTeam -getAtomics -Force
-### Every new powershell makes it viewable (sometimes you get an error on restart, up arrow and do it a second time)
-    $Host.PrivateData.ErrorForegroundColor = 'Yellow'; if ($?) {Import-Module "C:\AtomicRedTeam\invoke-atomicredteam\Invoke-AtomicRedTeam.psd1" -Force}
 
 ## Template for command (up arrow is your friend)
     Invoke-AtomicTest T####.00# -GetPrereqs
