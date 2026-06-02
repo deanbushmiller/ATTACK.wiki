@@ -8,6 +8,7 @@
 
     
 ***
+# My image will reboot every hour - it does not have a license.
 
 # Build Windows 2012 R2 or use my image
 ## All installs are easier with cut and paste
@@ -31,6 +32,12 @@
     IEX (IWR 'https://raw.githubusercontent.com/redcanaryco/invoke-atomicredteam/master/install-atomicredteam.ps1' -UseBasicParsing); Install-AtomicRedTeam -getAtomics -Force
 ### Every new powershell makes it viewable (sometimes you get an error on restart, up arrow and do it a second time)
     $Host.PrivateData.ErrorForegroundColor = 'Yellow'; if ($?) {Import-Module "C:\AtomicRedTeam\invoke-atomicredteam\Invoke-AtomicRedTeam.psd1" -Force}
+
+# Layout of interface and applications
+## You have 5 interfaces to juggle during labs
+### event viewer, power shell, file explorer, notepad for copy paste, Excel for reviewing atomic logs
+### If the machine reboots all of the windows are closed
+### Run power shell as administrator. This is where most of the labs break.
 
 # Extras
 ## Install putty and generate keys For 1552.002 #2
