@@ -11,7 +11,7 @@
 [User Execution](https://attack.mitre.org/techniques/T1204)
 Malicious File
 
-### [Atomic Test] https://www.atomicredteam.io/docs/atomics/T1204.002#atomic-test-5-office-launching-bat-file-from-appdata
+### [Atomic Test](https://www.atomicredteam.io/docs/atomics/T1204.002#atomic-test-5-office-launching-bat-file-from-appdata)
 
 
 #### Execution
