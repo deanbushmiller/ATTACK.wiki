@@ -34,10 +34,14 @@
     $Host.PrivateData.ErrorForegroundColor = 'Yellow'; if ($?) {Import-Module "C:\AtomicRedTeam\invoke-atomicredteam\Invoke-AtomicRedTeam.psd1" -Force}
 
 # Layout of interface and applications
+## If the machine reboots all of the windows are closed
+### Run power shell as administrator. This is where most of the labs break.
 ## You have 5 interfaces to juggle during labs
 ### event viewer, power shell, file explorer, notepad for copy paste, Excel for reviewing atomic logs
-### If the machine reboots all of the windows are closed
-### Run power shell as administrator. This is where most of the labs break.
+### I set up overlapping windows
+<img width="1721" height="965" alt="layout-attack-lab" src="https://github.com/user-attachments/assets/f8e7a361-10a4-48f2-ad83-e91332b0debd" />
+
+
 
 # Extras
 ## Install putty and generate keys For 1552.002 #2
