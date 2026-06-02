@@ -7,6 +7,10 @@
 
     Invoke-AtomicTest T####.00# -TestNumbers #
 ### Part 1
+#### What is attack: https://attack.mitre.org/techniques/T1204/002/
+#### What are we running: https://www.atomicredteam.io/docs/atomics/T1204.002#atomic-test-5-office-launching-bat-file-from-appdata
+
+
 #### Execution
     Invoke-AtomicTest T1204.002 -TestNumbers 1
 > Why did it fail? What can you do about it?
@@ -17,7 +21,7 @@
 > Drill down to the numbered directory
 > What artifact do you see?
 
-#### What happened?
+#### What did we do?
 ***
 
 
