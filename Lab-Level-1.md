@@ -28,34 +28,7 @@
 #### What did we do?
 ***
 
-
 <img width="600" height="700" alt="atomic_test5_no_cleanup" src="https://github.com/user-attachments/assets/5b7e41ff-80de-486a-844c-c46934f4f9d7" />
 
 
-#### Persistence
-    Invoke-AtomicTest T1543.003 -TestNumbers 2
-#### Privilege Escalation
-    Invoke-AtomicTest T1055.001 -TestNumbers 1
-### Part 2
-#### Defense Evasion
-    Invoke-AtomicTest T1564.001 -TestNumbers 3
-#### Discovery
-    Invoke-AtomicTest T1518.001 -TestNumbers 1
-
-***
-
-    Invoke-AtomicTest T1518.001 -TestNumbers 2
-
-***
-
-    Invoke-AtomicTest T1518.001 -TestNumbers 5
-#### Lateral Movement
-#### Collection
-    Invoke-AtomicTest T1113 -TestNumbers 6
-#### Command and Control
-    Invoke-AtomicTest T1106 -TestNumbers 9
-
-***
-
-    Invoke-AtomicTest T1106 -TestNumbers 10
 
