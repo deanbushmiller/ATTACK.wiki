@@ -39,7 +39,8 @@
 ## You have 5 interfaces to juggle during labs
 ### event viewer, power shell, file explorer, notepad for copy paste, Excel for reviewing atomic logs
 ### I set up overlapping windows
-<img width="1721" height="965" alt="layout-attack-lab" src="https://github.com/user-attachments/assets/f8e7a361-10a4-48f2-ad83-e91332b0debd" />
+
+<img width="1721" height="965" alt="layout-attack-lab" src="https://github.com/user-attachments/assets/f5f47e0b-3f0c-4c9f-90aa-9a81ee8d459e" />
 
 
 
