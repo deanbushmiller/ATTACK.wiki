@@ -44,6 +44,7 @@
 <image>
 
 #### Notes:
+>
 > Steps 1–4 represent the pre-test delivery phase — the binary is pulled from GitHub via Invoke-WebRequest as a prerequisite before the actual test commands run.
 > Steps 5–6 are the sc.exe create half — this writes the service configuration into the registry under HKLM\SYSTEM\CurrentControlSet\Services\, which is what gives the service persistence across reboots.
 > Steps 7–8 are the sc.exe start half — the Service Control Manager (SCM) reads the registry entry and spawns the binary as a new process.
