@@ -63,8 +63,7 @@
 
 #### What did we do?
 ***
-
-<image>
+<img width="600" height="750" alt="T1543_003_test2_service_install_cmd" src="https://github.com/user-attachments/assets/c445c0d9-8b33-4fe7-8870-00899a4717d5" />
 
 #### Notes:
 
