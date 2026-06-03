@@ -8,8 +8,6 @@
     Invoke-AtomicTest T####.00# -TestNumbers #
 ***
 
-[Techniques](https://attack.mitre.org/techniques/enterprise)
-[Enterprise](https://attack.mitre.org/techniques/enterprise)
 [User Execution](https://attack.mitre.org/techniques/T1204)
 [Malicious File](https://attack.mitre.org/techniques/T1204/002/)
 
