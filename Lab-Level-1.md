@@ -8,7 +8,7 @@
     Invoke-AtomicTest T####.00# -TestNumbers #
 ***
 
-## [User Execution](https://attack.mitre.org/techniques/T1204)
+## [Execution](https://attack.mitre.org/techniques/T1204)
 [Malicious File](https://attack.mitre.org/techniques/T1204/002/)
 
 [Atomic Test](https://www.atomicredteam.io/docs/atomics/T1204.002#atomic-test-5-office-launching-bat-file-from-appdata)
@@ -28,7 +28,7 @@
 
 <img width="600" height="700" alt="atomic_test5_no_cleanup" src="https://github.com/user-attachments/assets/5b7e41ff-80de-486a-844c-c46934f4f9d7" />
 
-## [Create or Modify System Process](https://attack.mitre.org/techniques/T1543)
+## Persistence [Create or Modify System Process](https://attack.mitre.org/techniques/T1543)
 [Windows Service](https://attack.mitre.org/techniques/T1543/003/)
 
 [Atomic Test](https://www.atomicredteam.io/docs/atomics/T1543.003/)
