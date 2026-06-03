@@ -1,14 +1,14 @@
 # Labs for level 1 class
 
-## Template for commands (up arrow is your friend)
-## Always get prerequisites
+### Template for commands (up arrow is your friend)
+### Always get prerequisites
     Invoke-AtomicTest T####.00# -GetPrereqs
     Invoke-AtomicTest T####.00# -TestNumbers # -GetPrereqs
-## Then execute 
+### Then execute 
     Invoke-AtomicTest T####.00# -TestNumbers #
 ***
 
-[User Execution](https://attack.mitre.org/techniques/T1204)
+## [User Execution](https://attack.mitre.org/techniques/T1204)
 [Malicious File](https://attack.mitre.org/techniques/T1204/002/)
 
 [Atomic Test](https://www.atomicredteam.io/docs/atomics/T1204.002#atomic-test-5-office-launching-bat-file-from-appdata)
