@@ -8,12 +8,12 @@
     Invoke-AtomicTest T####.00# -TestNumbers #
 ***
 
-## [Techniques](https://attack.mitre.org/techniques/enterprise)
+[Techniques](https://attack.mitre.org/techniques/enterprise)
 [Enterprise](https://attack.mitre.org/techniques/enterprise)
 [User Execution](https://attack.mitre.org/techniques/T1204)
 [Malicious File](https://attack.mitre.org/techniques/T1204/002/)
 
-## [Atomic Test](https://www.atomicredteam.io/docs/atomics/T1204.002#atomic-test-5-office-launching-bat-file-from-appdata)
+[Atomic Test](https://www.atomicredteam.io/docs/atomics/T1204.002#atomic-test-5-office-launching-bat-file-from-appdata)
 
 ### Copy to powershell
     Invoke-AtomicTest T1204.002 -TestNumbers 1
