@@ -81,7 +81,7 @@ No cleanup step is defined in Test #1, meaning WinRM remains enabled after the t
 
 #### What did we do?
 ***
-<img width="3=600" height="900" alt="T1113_test8_copyfromscreen" src="https://github.com/user-attachments/assets/48055143-afa4-49bc-88d5-90ba264d5e96" />
+<img width="600" height="900" alt="T1113_test8_copyfromscreen" src="https://github.com/user-attachments/assets/48055143-afa4-49bc-88d5-90ba264d5e96" />
 
 
 #### Notes:
