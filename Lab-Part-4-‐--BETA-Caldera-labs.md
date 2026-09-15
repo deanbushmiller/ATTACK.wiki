@@ -13,6 +13,16 @@ agent is not connected yet, finish the Windows victim lab first.
 
 ---
 
+## What changed from your Atomic labs
+
+- You drive from the server, not the Windows box.
+- Prerequisite downloads do not run for you. You attach those files as payloads.
+- Prompts become facts you set once.
+- A batch of test numbers becomes a set of separate abilities.
+- Manual mode gives you the same one-at-a-time pace you have today.
+
+---
+
 ## How Atomic tests become abilities
 
 The Atomic plugin ships with Caldera. When you enable it, it clones the Red
@@ -443,17 +453,6 @@ flowchart TD
 **Watch for.** The outbound FTP session. Despite the name, the default transfer is
 not encrypted. That is the trick question in your wiki.
 
----
-
-## What changed from your Atomic labs
-
-- You drive from the server, not the Windows box.
-- Prerequisite downloads do not run for you. You attach those files as payloads.
-- Prompts become facts you set once.
-- A batch of test numbers becomes a set of separate abilities.
-- Manual mode gives you the same one-at-a-time pace you have today.
-
----
 
 ## Next
 
