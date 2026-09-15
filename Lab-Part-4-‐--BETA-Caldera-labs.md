@@ -242,10 +242,12 @@ reboot.
 5. Run `Get-LocalUser` and compare.
 
 **Diagram.**
+```mermaid
 flowchart TD
   A["New-LocalUser 'Administrator ' -NoPassword"] --> B[SAM treats the trailing space as a distinct name]
   B --> C[Account created, hidden from common tools]
   C --> D[Account still works for authentication]
+```
 
 **Watch for.** The account creation event, and how enumeration tools drop the
 trailing space.
