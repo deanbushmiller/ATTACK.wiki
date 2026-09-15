@@ -1,6 +1,6 @@
 # Lab 0: Setup
 
-**Order of pages: do Lab 0 first, then [Lab 1](Lab-1v2), then [Lab 2](Lab-2v2).**
+**Order of pages: do Lab 0 first, then [Lab 1](Lab Part 1), then [Lab 2](Lab Part 2).**
 
 > [!WARNING]
 > The class image has no license. It reboots after one hour of run time.
