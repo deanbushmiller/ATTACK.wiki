@@ -1,6 +1,6 @@
 # Lab 1: Level 1 class
 
-**Order of pages: do [Lab 0](Lab-0v2) first, then Lab 1, then [Lab 2](Lab-2v2).**
+**Order of pages: do [Lab 0](Lab Part 0) first, then Lab 1, then [Lab 2](Lab Part 2).**
 
 > [!IMPORTANT]
 > Arm PowerShell before you start. Run the start-of-session command from [Lab 0 step 6](Lab-0v2#6-run-the-start-of-session-command).
