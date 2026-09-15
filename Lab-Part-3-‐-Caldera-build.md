@@ -37,6 +37,7 @@ You need two downloads.
    holds the VM files.
 2. The official Ubuntu Server 22.04 LTS ISO.
    - Link: https://releases.ubuntu.com/22.04/
+   - or above other options
    - Pick the file named `ubuntu-22.04-live-server-amd64.iso`.
 
 Use 22.04. The build targets it.
