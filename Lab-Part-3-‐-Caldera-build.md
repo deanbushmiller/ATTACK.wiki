@@ -1,4 +1,4 @@
-You need to download the iso:
+# You need to download the iso before anything else
 **Official Canonical Releases (Current Point Release)**
 
 * **Release Page:** [[releases.ubuntu.com/jammy](https://releases.ubuntu.com/jammy/)](https://releases.ubuntu.com/jammy/)
