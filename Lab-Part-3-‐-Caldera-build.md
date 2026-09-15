@@ -33,7 +33,7 @@ covers VirtualBox.
 
 You need two downloads.
 
-1. The Caldera server VM package. This is the folder your instructor provides. It
+1. The Caldera server VM package. [unZip me](https://github.com/deanbushmiller/ATTACK/blob/main/lab-machine-build.zip)  It
    holds the VM files.
 2. The official Ubuntu Server 22.04 LTS ISO.
    - Link: https://releases.ubuntu.com/22.04/
