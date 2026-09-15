@@ -1,7 +1,5 @@
 # Lab 2: Level 2 class
 
-**Order of pages: do [Lab 0](Lab-0v2) first, then [Lab 1](Lab-1v2), then Lab 2.**
-
 > [!IMPORTANT]
 > Arm PowerShell before you start. Run the start-of-session command from [Lab 0 step 6](Lab-0v2#6-run-the-start-of-session-command).
 > Do it again after every reboot.
